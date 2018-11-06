@@ -46,7 +46,7 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen los tres tur
 
 #### Clase Mesa
 
-Clase mesa para la generacion de objetos de tipo mesa, para su creacion primero declaramos los distintos atributos y creamos un constructor vacio y otro con todos los atributos, a su vez creamos los distintos getters y setters.
+**Clase mesa para la generacion de objetos de tipo mesa, para su creacion primero declaramos los distintos atributos y creamos un constructor vacio y otro con todos los atributos, a su vez creamos los distintos getters y setters.**
 
 package org.ReservaMesas.Dominio;
 
