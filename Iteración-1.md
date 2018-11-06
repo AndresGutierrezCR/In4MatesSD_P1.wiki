@@ -46,6 +46,8 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen los tres tur
 
 #### Clase Mesa
 
+Clase mesa para la generacion de objetos de tipo mesa, para su creacion primero declaramos los distintos atributos y creamos un constructor vacio y otro con todos los atributos, a su vez creamos los distintos getters y setters.
+
 package org.ReservaMesas.Dominio;
 
 import org.ReservaMesas.Persistencia.GestorMesa;
@@ -123,6 +125,8 @@ public class Mesa {
 
 #### Enumerado Estados
 
+Creamos una clase de enumerados que tendra los distintos estados en los que se puede encontrar una mesa.
+
 package org.ReservaMesas.Dominio;
 
 public enum Estados {
@@ -142,6 +146,8 @@ public enum Estados {
 ### Persistencia
 
 #### Clase Agente
+
+Se crea la clase agente que nos permitira conectarnos a la BBDD y añadir, eliminar, leer y borrar los distintos datos necesarios para el funcionamiento de nuestra aplicacion.
 
 package org.ReservaMesas.Persistencia;
 
@@ -203,6 +209,8 @@ public class Agente {
 }
 
 #### Clase Gestor Mesa
+
+El gestor de mesas nos servira de intermediario ente el agente de la base de datos y la capa de dominio, para ello crearemos una lista de mesas donde se recogeran las distintas mesas que esten registradas en la BBDD, este gestor nos permitira, añadir, leer, eliminar y modificar mesas en nuestra BBDD.
 
 package org.ReservaMesas.Persistencia;
 
