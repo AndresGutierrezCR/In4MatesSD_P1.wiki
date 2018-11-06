@@ -46,7 +46,7 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen los tres tur
 
 #### Clase Mesa
 
-`package org.ReservaMesas.Dominio;
+package org.ReservaMesas.Dominio;
 
 import org.ReservaMesas.Persistencia.GestorMesa;
 
@@ -119,6 +119,6 @@ public class Mesa {
 	}
 	
 
-}`
+}
 
 ### Persistencia
