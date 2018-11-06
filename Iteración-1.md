@@ -140,3 +140,173 @@ public enum Estados {
 }
 
 ### Persistencia
+
+#### Clase Agente
+
+package org.ReservaMesas.Persistencia;
+
+import java.awt.List;
+import java.sql.*;
+import java.util.LinkedList;
+import java.util.Vector;
+
+public class Agente {
+
+    protected static Agente mInstancia = null;
+    protected static Connection mBD;
+    private static String url = "jdbc:oracle:thin:in4mates@//localhost:1521/xe";
+    private static String driver = "oracle.jdbc.driver.OracleDriver";
+
+
+    private Agente() throws Exception {
+        conectar();
+
+    }
+
+    
+    public static Agente getAgente() throws Exception {
+        if (mInstancia == null) {
+            mInstancia = new Agente();
+        }
+        return mInstancia;
+    }
+
+    private void conectar() throws Exception {
+        Class.forName(driver);
+        mBD = DriverManager.getConnection(url, "in4mates", "in4mates");;
+    }
+
+    
+    public void desconectar() throws Exception {
+        mBD.close();
+    }
+
+    
+    public int modificar(String SQL) throws SQLException, Exception {
+        PreparedStatement stmt = mBD.prepareStatement(SQL);
+        int res = stmt.executeUpdate();
+        stmt.close();
+        desconectar();
+        return res;
+    }
+
+
+    public ResultSet leer(String SQL) throws SQLException, Exception {
+        
+
+        PreparedStatement stmt = mBD.prepareStatement(SQL);
+        ResultSet resultado = stmt.executeQuery(SQL);
+
+        
+        return resultado;
+    }
+}
+
+#### Clase Gestor Mesa
+
+package org.ReservaMesas.Persistencia;
+
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.ArrayList;
+
+import org.ReservaMesas.Dominio.Estados;
+import org.ReservaMesas.Dominio.Mesa;
+
+public class GestorMesa {
+	
+	private ArrayList <Mesa> listaMesas;
+	
+	public GestorMesa() {
+		listaMesas=new ArrayList <Mesa>();
+	}
+
+	public ArrayList<Mesa> getListaMesas() {
+		return listaMesas;
+	}
+
+	public void setListaMesas(ArrayList<Mesa> listaMesas) {
+		this.listaMesas = listaMesas;
+	}
+	
+	public void delete(Mesa mesa) {
+		try {
+			Agente.getAgente().modificar("DELETE FROM mesas WHERE idMesa = "+mesa.getIdMesa()+";");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+	
+	public void update(Mesa mesa) {
+		try {
+			Agente.getAgente().modificar("UPDATE mesas SET comensales="+mesa.getComensales()+", "
+					+ "estado='"+mesa.getEstado()+"' WHERE idMesa = "+mesa.getIdMesa()+";");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+	
+	public void insert(Mesa mesa) {
+		try {
+			Agente.getAgente().modificar("INSERT INTO mesas VALUES("+mesa.getIdMesa()+","+mesa.getComensales()+
+					",'"+mesa.getEstado()+"');");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+	
+	public void read(Mesa mesa) {
+		ResultSet resultado;
+		try {
+			resultado = Agente.getAgente().leer("SELECT * FROM mesas WHERE idmesa="+mesa.getIdMesa()+";");
+			while(resultado.next()) {
+				mesa.setComensales(resultado.getInt(2));
+				Estados estado=Estados.valueOf(resultado.getString(3));
+				mesa.setEstado(estado);
+			}
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+	
+	public void readAll() {
+		ResultSet resultado;
+		
+		try {
+			resultado = Agente.getAgente().leer("SELECT * FROM mesas ORDER BY idMesa");
+			Mesa mesa;
+			
+			while (resultado.next()){
+				
+				Estados estado=Estados.valueOf(resultado.getString(3));
+				mesa=new Mesa(resultado.getInt(1),resultado.getInt(2),estado);
+				listaMesas.add(mesa);
+			}
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		
+	}
+
+}
