@@ -8,34 +8,34 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen las distinta
 
 ## Análisis
 
-### Diagrama de analisis de la iteracion 2 V1.0.0
+### Diagrama de analisis de la iteracion 3 V1.0.0
 
-<a href="https://gyazo.com/ead1975824435e1c640645cf07740e7b"><img src="https://i.gyazo.com/ead1975824435e1c640645cf07740e7b.jpg" alt="Image from Gyazo" width="657"/></a>
+<a href="https://gyazo.com/2d03c0dd65af41fdcd58613dc6855a8e"><img src="https://i.gyazo.com/2d03c0dd65af41fdcd58613dc6855a8e.jpg" alt="Image from Gyazo" width="676"/></a>
 
-### Diagrama de comunicación de la iteracion 2 V1.0.0
+### Diagrama de comunicación de la iteracion 3 V1.0.0
 
-<a href="https://gyazo.com/469df76fe7a285cf7525b88c85dc68d7"><img src="https://i.gyazo.com/469df76fe7a285cf7525b88c85dc68d7.jpg" alt="Image from Gyazo" width="1060"/></a>
+<a href="https://gyazo.com/f640e3adbc1866479829dc8b0a2f8713"><img src="https://i.gyazo.com/f640e3adbc1866479829dc8b0a2f8713.jpg" alt="Image from Gyazo" width="1046"/></a>
 
-### Diagrama de comunicación alternativo de la iteracion 2 V1.0.0
+### Diagrama de comunicación alternativo de la iteracion 3 V1.0.0
 
-<a href="https://gyazo.com/bcb16946084cf141996822f2c1aebfe6"><img src="https://i.gyazo.com/bcb16946084cf141996822f2c1aebfe6.jpg" alt="Image from Gyazo" width="1103"/></a>
+<a href="https://gyazo.com/d257d5e4aa6353cf1b0bcf1fccb0ff9e"><img src="https://i.gyazo.com/d257d5e4aa6353cf1b0bcf1fccb0ff9e.jpg" alt="Image from Gyazo" width="1145"/></a>
 
-### Diagrama de secuencia de la iteracion 2 V1.0.0
+### Diagrama de secuencia de la iteracion 3 V1.0.0
 
-<a href="https://gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff"><img src="https://i.gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff.jpg" alt="Image from Gyazo" width="453"/></a>
+<a href="https://gyazo.com/64cb6341e99569c20210e6165de3b273"><img src="https://i.gyazo.com/64cb6341e99569c20210e6165de3b273.jpg" alt="Image from Gyazo" width="373"/></a>
 
-### Diagrama de secuencia alternativo de la iteracion 2 V1.0.0
+### Diagrama de secuencia alternativo de la iteracion 3 V1.0.0
 
-<a href="https://gyazo.com/8478e887ebb05e67ad3d92c4c3d4118a"><img src="https://i.gyazo.com/8478e887ebb05e67ad3d92c4c3d4118a.jpg" alt="Image from Gyazo" width="394"/></a>
+<a href="https://gyazo.com/eaed38327576572ca8572c43a2ab9ca3"><img src="https://i.gyazo.com/eaed38327576572ca8572c43a2ab9ca3.jpg" alt="Image from Gyazo" width="387"/></a>
 
 ## Diseño
 
-### Diagrama de clases de la iteracion 2 V1.0.0
+### Diagrama de clases de la iteracion 3 V1.0.0
 
-<a href="https://gyazo.com/3d2d2d509b9724e7d1388a28392d1c24"><img src="https://i.gyazo.com/3d2d2d509b9724e7d1388a28392d1c24.jpg" alt="Image from Gyazo" width="1965"/></a>
+<a href="https://gyazo.com/373c91c77310361ee4761cdc6281f731"><img src="https://i.gyazo.com/373c91c77310361ee4761cdc6281f731.jpg" alt="Image from Gyazo" width="1694"/></a>
 
 ### Tablas de la iteracion 2 V1.0.0
 
-<a href="https://gyazo.com/7b0079c75341ddd7aecc95091a5f92db"><img src="https://i.gyazo.com/7b0079c75341ddd7aecc95091a5f92db.png" alt="Image from Gyazo" width="160"/></a>
+No se ha añadido ninguna nueva tabla a la BBDD.
 
 ## Implementación
