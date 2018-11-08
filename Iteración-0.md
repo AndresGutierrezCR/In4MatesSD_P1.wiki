@@ -74,11 +74,34 @@ En esta tabla se incluyen la lista de requisitos final, con el número asignado 
 
 [Diagrama de caso de usos global v_1.0](https://i.gyazo.com/1847cb11b680fc715fad50645259304f.jpg)
 
+En el diagrama de casos de uso identificamos dos actores: el jefe de sala y el camarero
+
+* Jefe de sala: 
+ Los casos de usos para el jefe de sala son:
+  ** Ver configuración mesas: este caso de uso permite mostrar las mesas disponibles en el local, ademas de el       numero de comensales de estas y el estado en el que están dichas mesas. 
+  ** Asignar una mesa: El cliente llamara por teléfono al restaurante o acudirá para solicitar una reserva de una mesa, el jefe de sala tomará los datos a el cliente y realizara la reserva de la mesa.
+   *** Si pasado un tiempo prudencial el cliente no acude a la reserva, ésta será cancelada.
+ ** Consultar estadísticas: El jefe de sala podrá consultar las estadísticas de los platos e ingredientes pedidos por los clientes de dicho restaurante.
+
+* Camarero: 
+  ** Anotar la comanda: El camarero anotará la comanda de los cliente cuando este en su mesa.
+  ** Pago y liberación de mesa: El camarero realizara el cobro a los clientes y preparar la mesa para los siguientes.
+
+*Ambos podrán:
+  ** Secuenciar el estado de las mesas.
+
 ### Diagrama de casos de uso global v_1.1
 
 <a href="https://gyazo.com/c7687fc55d1161f7f17d5f00b86d6b1f"><img src="https://i.gyazo.com/c7687fc55d1161f7f17d5f00b86d6b1f.jpg" alt="Image from Gyazo" width="1131"/></a>
 
 [Diagrama de caso de usos global v_1.1](https://i.gyazo.com/c7687fc55d1161f7f17d5f00b86d6b1f.jpg)
+
+* En la primera version del digrama de casos de uso nos hemos dado cuenta de que necesitamos mas casos de uso para satisfacer los requisitos funcionales del cliente. Se han añadido dos actores: cocina y almacén. 
+
+** El almacén podrá hacer uso del sistema para realizar una prevision de las comidas para tener el almacén siempre sumistrado.
+
+** En cocina, se deberá poder notificar de que los platos pedidos por los clientes ya están preparados ademas de actualizar el almacén cada vez que se cocina un plato y lanzar una alarma si las provisiones bajan de cierto umbral. 
+ 
 
 ### Diagrama de casos de uso global v_1.2
 
@@ -87,6 +110,9 @@ En esta tabla se incluyen la lista de requisitos final, con el número asignado 
 
 [Diagrama de caso de usos global v_1.2](https://i.gyazo.com/4e673201ee825953e99034f91d29b58f.jpg)
 
+** En esta version hemos añadido un nuevo caso de uso que es necesario para poder diferenciar el tipo de usuario que se es dentro del sistema: autentificarse. A este caso de uso tendrán acceso todos los usuarios del sistema. 
+Ademas se ha cerrado el universo del programa a una aplicación monolítica de escritorio. 
+
 ## Diagrama de casos de uso global v_1.4 Final
 
 <a href="https://gyazo.com/10e475e5830235036422f07a2ff0256b"><img src="https://i.gyazo.com/10e475e5830235036422f07a2ff0256b.jpg" alt="Image from Gyazo" width="1197"/></a>
@@ -94,6 +120,8 @@ En esta tabla se incluyen la lista de requisitos final, con el número asignado 
 [Diagrama de caso de usos global v_1.4](https://i.gyazo.com/10e475e5830235036422f07a2ff0256b.jpg)
 
 <a href="https://gyazo.com/92f4af239f7ae27113d30f3e14d63f18"><img src="https://i.gyazo.com/92f4af239f7ae27113d30f3e14d63f18.png" alt="Image from Gyazo" width="944"/></a>
+
+** Como cambios finales del diagrama de casos de uso, se ha añadido un nuevo actor del sistema, el usuario general del que heredaran los demás actores. Este usuario tendrá acceso a la autenticación y después del tipo de actor que seas tendrás acceso a los demás casos de uso.   
 
 [Casos de uso finales](https://i.gyazo.com/92f4af239f7ae27113d30f3e14d63f18.png)
 ## Estimacion 
