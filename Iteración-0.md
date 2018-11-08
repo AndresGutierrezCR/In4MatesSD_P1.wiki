@@ -156,12 +156,12 @@ Hemos decidido hacer ese reparto de los casos de uso en los módulos que impleme
 
 * El módulo 1 y el principal sera el modulo de reserva de mesas. Este modulo abarcará los primeros 5 casos de uso. La version final resultante de la implementación de los 5 casos de uso sera la 5.0.0 (consideramos que un modulo cambia de version 1.X.X a 2.X.X cuando ha realizado un cambio grande, en este caso la implementación completa de un caso de uso).
 
-*El módulo 2 sera el módulo de control de acceso o módulo de autenticación.
+* El módulo 2 sera el módulo de control de acceso o módulo de autenticación.
 
 **A partir de este punto nuestra aplicación cumplirá el producto mínimo viable (V_1.0.0)**
 
-*El módulo tres será el encargado de la gestión de los camareros: CDU007 y CDU010
-*El módulo cuatro es el encargado de la gestión de la cocina: CDU008
-*El módulo cinco el responsable de lanzar los avisos cuando el tiempo de los estados supra un umbral de tiempo: CDU006
-*El módulo seis, posibilitara la creación del estadísticas. CDU009
-*El modulo siete, el módulo de almacén que abarcará los casos de uso: CDU011, CDU012 y CDU013
+* El módulo tres será el encargado de la gestión de los camareros: CDU007 y CDU010
+* El módulo cuatro es el encargado de la gestión de la cocina: CDU008
+* El módulo cinco el responsable de lanzar los avisos cuando el tiempo de los estados supra un umbral de tiempo: CDU006
+* El módulo seis, posibilitara la creación del estadísticas. CDU009
+* El modulo siete, el módulo de almacén que abarcará los casos de uso: CDU011, CDU012 y CDU013
