@@ -126,10 +126,42 @@ Ademas se ha cerrado el universo del programa a una aplicación monolítica de e
 
 [Casos de uso finales](https://i.gyazo.com/92f4af239f7ae27113d30f3e14d63f18.png)
 
-## Estimacion de tiempo.
+# Estimación de tiempo y prioridades
+
+## Estimación de tiempo y prioridades V_1.0.0
 
 <a href="https://gyazo.com/d904ed871f1df8e62735360124d9de33"><img src="https://i.gyazo.com/d904ed871f1df8e62735360124d9de33.png" alt="Image from Gyazo" width="1030"/></a>
 
 [Estimacion final](https://i.gyazo.com/d904ed871f1df8e62735360124d9de33.png)
 
 Cada tarea será desempeñada por dos personas, las iteraciones principales (aquellas con prioridad 1 a 6) tienen una carga de trabajo de 73 horas con lo cual para finalizarlo en la fecha prevista (23 noviembre) se necesita una media de horas de trabajo semanales por cada grupo de empleados de 10 horas. Cada trabajador tendra un salario hora de 18 euros.
+
+## Estimacion de tiempo y prioridades V_1.1.0
+
+(Insertar estimacion de tiempo V_1.1.0)
+
+El cambio realizado es sobre esta estimación es el cambio de dos prioridades, al considerar que el CDU010 tiene que tener una prioridad mas baja (más importante) que el CDU008. Por tanto hemos realizado un cambio en las prioridades y el CDU010 pasa a tener una prioridad 8 y el CDU008 pasa a tener una prioridad 9.
+
+## Estimacion de tiempo y prioridades V_1.2.0 (Final)
+
+(Insertar estimacion de tiempo V_1.2.0)
+
+Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hecho una estimación muy pesimista de los tiempos de trabajo de las disciplinas de la ingeniería del software de cada iteración. Por tanto hemos hecho una nueva estimación mas objetiva y optimista que la anterior, mas cercana a la realidad.
+
+# Estimacion de módulos V_1.0.0
+
+(Insertar imagen de estimación de módulos )
+
+Hemos decidido hacer ese reparto de los casos de uso en los módulos que implementaremos: 
+
+* El módulo 1 y el principal sera el modulo de reserva de mesas. Este modulo abarcará los primeros 5 casos de uso. La version final resultante de la implementación de los 5 casos de uso sera la 5.0.0 (consideramos que un modulo cambia de version 1.X.X a 2.X.X cuando ha realizado un cambio grande, en este caso la implementación completa de un caso de uso).
+
+*El módulo 2 sera el módulo de control de acceso o módulo de autenticación.
+
+**A partir de este punto nuestra aplicación cumplirá el producto mínimo viable (V_1.0.0)**
+
+*El módulo tres será el encargado de la gestión de los camareros: CDU007 y CDU010
+*El módulo cuatro es el encargado de la gestión de la cocina: CDU008
+*El módulo cinco el responsable de lanzar los avisos cuando el tiempo de los estados supra un umbral de tiempo: CDU006
+*El módulo seis, posibilitara la creación del estadísticas. CDU009
+*El modulo siete, el módulo de almacén que abarcará los casos de uso: CDU011, CDU012 y CDU013
