@@ -150,7 +150,7 @@ Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hech
 
 # Estimacion de módulos V_1.0.0
 
-(Insertar imagen de estimación de módulos )
+<a href="https://gyazo.com/a11e550b8330eeb3234f86315b343646"><img src="https://i.gyazo.com/a11e550b8330eeb3234f86315b343646.png" alt="Image from Gyazo" width="1958"/></a>
 
 Hemos decidido hacer ese reparto de los casos de uso en los módulos que implementaremos: 
 
