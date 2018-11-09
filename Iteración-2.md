@@ -38,4 +38,8 @@ El jefe de sala tiene a su disposición una pantalla donde aparece una sección 
 
 <a href="https://gyazo.com/7b0079c75341ddd7aecc95091a5f92db"><img src="https://i.gyazo.com/7b0079c75341ddd7aecc95091a5f92db.png" alt="Image from Gyazo" width="160"/></a>
 
+### Panel de la iteracion 2 V1.0.0
+
+<a href="https://gyazo.com/f9da0b7c55378a9b2bc053c896a0f012"><img src="https://i.gyazo.com/f9da0b7c55378a9b2bc053c896a0f012.png" alt="Image from Gyazo" width="996"/></a>
+
 ## Implementación
