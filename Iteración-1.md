@@ -38,6 +38,10 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen los tres tur
 
 <a href="https://gyazo.com/897a905d4c37a26e81dffda9c8d64a2a"><img src="https://i.gyazo.com/897a905d4c37a26e81dffda9c8d64a2a.png" alt="Image from Gyazo" width="156"/></a>
 
+### Panel de la iteracion 1 V1.0.0
+
+<a href="https://gyazo.com/c94ae8268bb4829eed94ae65b384f3c0"><img src="https://i.gyazo.com/c94ae8268bb4829eed94ae65b384f3c0.png" alt="Image from Gyazo" width="1136"/></a>
+
 ## Implementación
 
 ### Presentacion
