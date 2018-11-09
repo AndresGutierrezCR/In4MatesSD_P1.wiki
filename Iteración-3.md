@@ -32,7 +32,7 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen las distinta
 
 ### Diagrama de clases de la iteracion 3 V1.0.0
 
-<a href="https://gyazo.com/373c91c77310361ee4761cdc6281f731"><img src="https://i.gyazo.com/373c91c77310361ee4761cdc6281f731.jpg" alt="Image from Gyazo" width="1694"/></a>
+<a href="https://gyazo.com/fc40d79e07cab4dd215b01e76bd4bc99"><img src="https://i.gyazo.com/fc40d79e07cab4dd215b01e76bd4bc99.jpg" alt="Image from Gyazo" width="1694"/></a>
 
 ### Tablas de la iteracion 2 V1.0.0
 
