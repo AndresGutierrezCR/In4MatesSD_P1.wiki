@@ -138,7 +138,7 @@ Cada tarea será desempeñada por dos personas, las iteraciones principales (aqu
 
 ## Estimacion de tiempo y prioridades V_1.1.0
 
-(Insertar estimacion de tiempo V_1.1.0)
+<a href="https://gyazo.com/032535a4eeed973e8603edee39371378"><img src="https://i.gyazo.com/032535a4eeed973e8603edee39371378.png" alt="Image from Gyazo" width="827"/></a>
 
 El cambio realizado es sobre esta estimación es el cambio de dos prioridades, al considerar que el CDU010 tiene que tener una prioridad mas baja (más importante) que el CDU008. Por tanto hemos realizado un cambio en las prioridades y el CDU010 pasa a tener una prioridad 8 y el CDU008 pasa a tener una prioridad 9.
 
