@@ -38,4 +38,8 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen las distinta
 
 No se ha añadido ninguna nueva tabla a la BBDD.
 
+### Panel de la iteracion 3 V1.0.0
+
+<a href="https://gyazo.com/e46edd45df67bdd9589495b0558a626e"><img src="https://i.gyazo.com/e46edd45df67bdd9589495b0558a626e.png" alt="Image from Gyazo" width="1234"/></a>
+
 ## Implementación
