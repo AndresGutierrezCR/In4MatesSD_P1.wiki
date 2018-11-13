@@ -40,8 +40,10 @@ No se ha añadido ninguna nueva tabla a la BBDD.
 
 ### Panel de la iteracion 5 V1.0.0
 
-<a href="https://gyazo.com/01c9e01feb1b519cba9778f4f4f8a984"><img src="https://i.gyazo.com/01c9e01feb1b519cba9778f4f4f8a984.png" alt="Image from Gyazo" width="1974"/></a>
+No se ha añadido ninguna nueva interfaz para esta iteración.
 
-<a href="https://gyazo.com/ad755bd1dafd1742972035186c5d701b"><img src="https://i.gyazo.com/ad755bd1dafd1742972035186c5d701b.png" alt="Image from Gyazo" width="2206"/></a>
+### Documento cambios realizados para el desarrollo Iteración 5
+
+
 
 ## Implementación
