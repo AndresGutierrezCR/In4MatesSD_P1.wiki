@@ -42,10 +42,13 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 
 (Insertar imagen de las tablas)
 
+### Documento cambios realizados para el desarrollo Iteración 6
+
+[Documento Cambios Iteración 6](https://drive.google.com/file/d/1Sqyfce8Uf-YiwO6r7x-XQth29z8l6ZRN/view?usp=sharing)
+
 ### Panel de la iteracion 6 V1.0.0
 
 (insertar imagen de la interfaz)
 
 ## Implementación
 
-https://drive.google.com/file/d/1Sqyfce8Uf-YiwO6r7x-XQth29z8l6ZRN/view?usp=sharing
