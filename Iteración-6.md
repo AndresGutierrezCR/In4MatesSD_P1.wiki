@@ -42,10 +42,6 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 
 <a href="https://gyazo.com/0a88b6c68ced59ee100703eec848b48c"><img src="https://i.gyazo.com/0a88b6c68ced59ee100703eec848b48c.png" alt="Image from Gyazo" width="1180"/></a>
 
-### Tablas de la iteracion 4 V1.0.0
-
-(Insertar imagen de las tablas)
-
 ### Documento cambios realizados para el desarrollo Iteración 6
 
 [Documento Cambios Iteración 6](https://drive.google.com/file/d/1Sqyfce8Uf-YiwO6r7x-XQth29z8l6ZRN/view?usp=sharing)
