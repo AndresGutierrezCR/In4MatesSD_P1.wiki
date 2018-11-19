@@ -148,6 +148,12 @@ El cambio realizado es sobre esta estimación es el cambio de dos prioridades, a
 
 Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hecho una estimación muy pesimista de los tiempos de trabajo de las disciplinas de la ingeniería del software de cada iteración. Por tanto hemos hecho una nueva estimación mas objetiva y optimista que la anterior, mas cercana a la realidad.
 
+## Diagrama de Gantt V_1.0.0 (Final)
+
+<a href="https://gyazo.com/f380065ea4a881e58ef89e4047cef9d0"><img src="https://i.gyazo.com/f380065ea4a881e58ef89e4047cef9d0.png" alt="Image from Gyazo" width="1100"/></a>
+
+<a href="https://gyazo.com/70f3cf96ef22f152de04f4b4a3a64111"><img src="https://i.gyazo.com/70f3cf96ef22f152de04f4b4a3a64111.png" alt="Image from Gyazo" width="1004"/></a>
+
 ## Estimacion de imputacion de horas linea base V_1.0.0 (Final)
 
 <a href="https://gyazo.com/32654830a39db1965c74781b3229a7a9"><img src="https://i.gyazo.com/32654830a39db1965c74781b3229a7a9.png" alt="Image from Gyazo" width="767"/></a>
