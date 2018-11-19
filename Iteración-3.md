@@ -12,14 +12,6 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen las distinta
 
 <a href="https://gyazo.com/2d03c0dd65af41fdcd58613dc6855a8e"><img src="https://i.gyazo.com/2d03c0dd65af41fdcd58613dc6855a8e.jpg" alt="Image from Gyazo" width="676"/></a>
 
-### Diagrama de comunicación de la iteracion 3 V1.0.0
-
-<a href="https://gyazo.com/f640e3adbc1866479829dc8b0a2f8713"><img src="https://i.gyazo.com/f640e3adbc1866479829dc8b0a2f8713.jpg" alt="Image from Gyazo" width="1046"/></a>
-
-### Diagrama de comunicación alternativo de la iteracion 3 V1.0.0
-
-<a href="https://gyazo.com/d257d5e4aa6353cf1b0bcf1fccb0ff9e"><img src="https://i.gyazo.com/d257d5e4aa6353cf1b0bcf1fccb0ff9e.jpg" alt="Image from Gyazo" width="1145"/></a>
-
 ### Diagrama de secuencia de la iteracion 3 V1.0.0
 
 <a href="https://gyazo.com/64cb6341e99569c20210e6165de3b273"><img src="https://i.gyazo.com/64cb6341e99569c20210e6165de3b273.jpg" alt="Image from Gyazo" width="373"/></a>
@@ -27,6 +19,14 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen las distinta
 ### Diagrama de secuencia alternativo de la iteracion 3 V1.0.0
 
 <a href="https://gyazo.com/eaed38327576572ca8572c43a2ab9ca3"><img src="https://i.gyazo.com/eaed38327576572ca8572c43a2ab9ca3.jpg" alt="Image from Gyazo" width="387"/></a>
+
+### Diagrama de comunicación de la iteracion 3 V1.0.0
+
+<a href="https://gyazo.com/f640e3adbc1866479829dc8b0a2f8713"><img src="https://i.gyazo.com/f640e3adbc1866479829dc8b0a2f8713.jpg" alt="Image from Gyazo" width="1046"/></a>
+
+### Diagrama de comunicación alternativo de la iteracion 3 V1.0.0
+
+<a href="https://gyazo.com/d257d5e4aa6353cf1b0bcf1fccb0ff9e"><img src="https://i.gyazo.com/d257d5e4aa6353cf1b0bcf1fccb0ff9e.jpg" alt="Image from Gyazo" width="1145"/></a>
 
 ## Diseño
 
@@ -43,3 +43,15 @@ No se ha añadido ninguna nueva tabla a la BBDD.
 <a href="https://gyazo.com/e46edd45df67bdd9589495b0558a626e"><img src="https://i.gyazo.com/e46edd45df67bdd9589495b0558a626e.png" alt="Image from Gyazo" width="1234"/></a>
 
 ## Implementación
+
+### Presentacion
+
+<a href="https://gyazo.com/ce35d42f3dcbe19dfac18da7e33d86f3"><img src="https://i.gyazo.com/ce35d42f3dcbe19dfac18da7e33d86f3.png" alt="Image from Gyazo" width="2384"/></a>
+
+### Dominio
+
+No se añade ninguna clase nueva.
+
+### Persistencia
+
+No se añade ninguna clase nueva.
