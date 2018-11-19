@@ -142,9 +142,9 @@ Cada tarea será desempeñada por dos personas, las iteraciones principales (aqu
 
 El cambio realizado es sobre esta estimación es el cambio de dos prioridades, al considerar que el CDU010 tiene que tener una prioridad mas baja (más importante) que el CDU008. Por tanto hemos realizado un cambio en las prioridades y el CDU010 pasa a tener una prioridad 8 y el CDU008 pasa a tener una prioridad 9.
 
-## Estimacion de tiempo y prioridades V_1.2.0 (Final)
+## Estimacion de tiempo y prioridades V_2.0.0 (Final)
 
-(Insertar estimacion de tiempo V_1.2.0)
+<a href="https://gyazo.com/95f77bdff2a60a8d212542e08190657a"><img src="https://i.gyazo.com/95f77bdff2a60a8d212542e08190657a.png" alt="Image from Gyazo" width="841"/></a>
 
 Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hecho una estimación muy pesimista de los tiempos de trabajo de las disciplinas de la ingeniería del software de cada iteración. Por tanto hemos hecho una nueva estimación mas objetiva y optimista que la anterior, mas cercana a la realidad.
 
