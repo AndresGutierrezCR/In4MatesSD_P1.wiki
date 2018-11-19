@@ -69,7 +69,7 @@ Tabla con los datos de las reservas correspondientes a las mesas reservadas con 
 
 <a href="https://gyazo.com/ce35d42f3dcbe19dfac18da7e33d86f3"><img src="https://i.gyazo.com/ce35d42f3dcbe19dfac18da7e33d86f3.png" alt="Image from Gyazo" width="2384"/></a>
 
-Panel que contiene una tabla con los datos de las reservas correspondientes a las mesas reservadas con la opción de ser canceladas una vez seleccionadas si se pulsa el botón "Cancelar Reserva".
+Panel que contiene una tabla con los datos de las reservas correspondientes a las mesas reservadas con la opción de ser canceladas una vez seleccionadas si se pulsa el botón "Cancelar".
 
 ### Dominio
 
