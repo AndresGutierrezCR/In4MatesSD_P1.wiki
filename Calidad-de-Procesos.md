@@ -7,7 +7,7 @@ Somos conscientes que todo proceso de evaluación y mejora requiere una evaluaci
     * Hemos definido una estrategia de implementación.
     * Hemos identificado y obtenido los entornos software necesarios para llevar a cabo el proyecto. 
                        
-Posibles mejoras:  Diseñar una guía de buenas prácticas de programación.
+      * Posibles mejoras:  Diseñar una guía de buenas prácticas de programación.
 
   * Proceso de Planificación del Proyecto. 
     * Se han definido los costes y el plan del proyecto.
@@ -16,7 +16,7 @@ Posibles mejoras:  Diseñar una guía de buenas prácticas de programación.
     * Hemos mantenido el modelo de ciclo de vida compuesto por etapas y definido en la organización. 
     * Hemos estimado fechas de entrega para cada módulo de la aplicación
               
-Posibles mejoras: Planificar la adquisición de materiales.
+      * Posibles mejoras: Planificar la adquisición de materiales.
 
 * Nivel de madurez 2.
   * Proceso de Suministro.
@@ -32,7 +32,7 @@ Posibles mejoras: Planificar la adquisición de materiales.
     * Hemos evaluado la adecuación de los roles
     * En cada asamblea, hemos informado a los stakeholders del progreso del proyecto.
               
-Posibles mejoras: Analizar las desviaciones de los planes respecto al proyecto.
+      * Posibles mejoras: Analizar las desviaciones de los planes respecto al proyecto.
 
   * Proceso de Gestión de la Configuración
     * Se han identificado los elementos que requieren gestión de configuración.
@@ -42,7 +42,7 @@ Posibles mejoras: Analizar las desviaciones de los planes respecto al proyecto.
     * Se recogen, verifican y almacenan los datos requeridos. 
     * Se analizan los datos para interpretar los resultados.
              	
-Posibles mejoras: Definir criterios para evaluar los elementos de información.
+      * Posibles mejoras: Definir criterios para evaluar los elementos de información.
 
     * Proceso de Aseguramiento de la Calidad.
       * Hemos llevado a cabo las evaluaciones de los procesos del servicio
