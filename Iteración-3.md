@@ -2,6 +2,10 @@
 
 En esta iteración se va a desarrollar el tercer caso de uso: Cancelar una reserva
 
+### Documento Resumen de la Iteración 3
+
+[Documento Resumen Iteración 3](https://drive.google.com/file/d/1iMv0YfK8PctOX-X7Iu5-1K3BWvtXLIIH/view?usp=sharing)
+
 ## Requisitos
 
 El jefe de sala tiene a su disposición una pantalla donde aparecen las distintas reservas de mesas que se han realizado para ese día. Desde esa pantalla se podrá seleccionar la reserva deseada y pulsando el botón de cancelar realizar la eliminación de la reserva.
