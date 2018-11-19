@@ -148,6 +148,38 @@ El cambio realizado es sobre esta estimación es el cambio de dos prioridades, a
 
 Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hecho una estimación muy pesimista de los tiempos de trabajo de las disciplinas de la ingeniería del software de cada iteración. Por tanto hemos hecho una nueva estimación mas objetiva y optimista que la anterior, mas cercana a la realidad.
 
+## Estimacion de imputacion de horas linea base V_1.0.0 (Final)
+
+<a href="https://gyazo.com/32654830a39db1965c74781b3229a7a9"><img src="https://i.gyazo.com/32654830a39db1965c74781b3229a7a9.png" alt="Image from Gyazo" width="767"/></a>
+
+<a href="https://gyazo.com/0e20bd0536b7fe7545b1b73cafb4872c"><img src="https://i.gyazo.com/0e20bd0536b7fe7545b1b73cafb4872c.png" alt="Image from Gyazo" width="765"/></a>
+
+<a href="https://gyazo.com/d05293471e1b0d456580dd0015df8823"><img src="https://i.gyazo.com/d05293471e1b0d456580dd0015df8823.png" alt="Image from Gyazo" width="768"/></a>
+
+<a href="https://gyazo.com/38e505ba5e06dee4151518822c3f6211"><img src="https://i.gyazo.com/38e505ba5e06dee4151518822c3f6211.png" alt="Image from Gyazo" width="273"/></a>
+
+## Imputacion de horas linea base Real V_1.0.0 (Final)
+
+<a href="https://gyazo.com/fb6597745f2e7e4a37bf25702f08ee21"><img src="https://i.gyazo.com/fb6597745f2e7e4a37bf25702f08ee21.png" alt="Image from Gyazo" width="768"/></a>
+
+<a href="https://gyazo.com/1ad5b8969cb458785083c0a937153bb8"><img src="https://i.gyazo.com/1ad5b8969cb458785083c0a937153bb8.png" alt="Image from Gyazo" width="774"/></a>
+
+<a href="https://gyazo.com/35a322a9e0ced713d0da6c18dcfb5689"><img src="https://i.gyazo.com/35a322a9e0ced713d0da6c18dcfb5689.png" alt="Image from Gyazo" width="766"/></a>
+
+<a href="https://gyazo.com/008ad086a9d17cbfa3fc0b8009e1f4e9"><img src="https://i.gyazo.com/008ad086a9d17cbfa3fc0b8009e1f4e9.png" alt="Image from Gyazo" width="245"/></a>
+
+## Estimacion de imputacion de horas V_1.0.0 (Final)
+
+<a href="https://gyazo.com/3520aba639b6b430ee3987a9139d87de"><img src="https://i.gyazo.com/3520aba639b6b430ee3987a9139d87de.png" alt="Image from Gyazo" width="764"/></a>
+
+<a href="https://gyazo.com/59519457559c6a2dff0c9987b673c33e"><img src="https://i.gyazo.com/59519457559c6a2dff0c9987b673c33e.png" alt="Image from Gyazo" width="764"/></a>
+
+<a href="https://gyazo.com/63d15e7835bf21778392f6fb10c3ec8f"><img src="https://i.gyazo.com/63d15e7835bf21778392f6fb10c3ec8f.png" alt="Image from Gyazo" width="764"/></a>
+
+<a href="https://gyazo.com/c27ccd3a63f7628693e713588104e59b"><img src="https://i.gyazo.com/c27ccd3a63f7628693e713588104e59b.png" alt="Image from Gyazo" width="765"/></a>
+
+<a href="https://gyazo.com/eeddcfc24d405ab36007e8c29daf872a"><img src="https://i.gyazo.com/eeddcfc24d405ab36007e8c29daf872a.png" alt="Image from Gyazo" width="274"/></a>
+
 # Estimacion de módulos V_1.0.0
 
 <a href="https://gyazo.com/a11e550b8330eeb3234f86315b343646"><img src="https://i.gyazo.com/a11e550b8330eeb3234f86315b343646.png" alt="Image from Gyazo" width="1958"/></a>
