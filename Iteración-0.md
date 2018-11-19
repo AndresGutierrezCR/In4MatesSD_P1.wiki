@@ -1,5 +1,9 @@
 # Iteración 0
 
+### Documento Resumen de la Iteración 0
+
+[Documento Resumen Iteración 0](https://drive.google.com/file/d/1uAqSR5RvSWOqOGAwGZmanxSPP1_17pwW/view?usp=sharing)
+
 ## Diagrama de requisitos
 
 Lo primero que hemos realizado es un análisis textual del documento del cliente sobre las funciones que debe tener su aplicación. De ese documento hemos sacado los siguientes requisitos. 
