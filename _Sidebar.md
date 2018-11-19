@@ -5,6 +5,7 @@
 + 2.3. [Acta 10 Oct](https://drive.google.com/file/d/1KMOu5y0sr0BIomxy8IgxGTV3cqJKa8GG/view)
 + 2.4. [Acta 15 Oct](https://drive.google.com/file/d/1z4zSvvAxl3Ya5jX-DV43i6HfqcVg9_ai/view)
 + 2.5. [Acta 05 Nov](https://drive.google.com/file/d/16YiUcmz2OxBuSzaJqqiWVRJ_nYgdj_qa/view?usp=sharing)
++ 2.6. [Acta 19 Nov](https://drive.google.com/file/d/1ps87MtoLvWFhJIXVmcYrNmBjZdP8Svm1/view?usp=sharing)
 3. [Iteraciones]()
 + 3.1. [Iteración 0](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Iteraci%C3%B3n-0)
 + 3.2. [Iteración 1](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Iteraci%C3%B3n-1)
