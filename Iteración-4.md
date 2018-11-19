@@ -34,6 +34,10 @@ El camarero podrá acceder a una interfaz desde la cual podrá tener acceso a la
 
 <a href="https://gyazo.com/7fd27958b77dde4f702c1d2b32dee0be"><img src="https://i.gyazo.com/7fd27958b77dde4f702c1d2b32dee0be.jpg" alt="Image from Gyazo" width="1512"/></a>
 
+### Diagrama de secuencia de la iteracion 4 V1.0.0
+
+<a href="https://gyazo.com/802979babcd7c4dd69baf299b07d30ee"><img src="https://i.gyazo.com/802979babcd7c4dd69baf299b07d30ee.jpg" alt="Image from Gyazo" width="1008"/></a>
+
 ### Tablas de la iteracion 4 V1.0.0
 
 No se ha añadido ninguna nueva tabla a la BBDD.
