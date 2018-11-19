@@ -18,17 +18,25 @@ A través de una interfaz IU_P_AsigMesas, diseñada para asignación de mesas po
 
 <a href="https://gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff"><img src="https://i.gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff.jpg" alt="Image from Gyazo" width="453"/></a>
 
+El Jefe de Sala envía datos sobre una determinada mesa y el sistema devuelve la confirmación de registro de dichos datos.
+
 ### Diagrama de secuencia alternativo de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/8478e887ebb05e67ad3d92c4c3d4118a"><img src="https://i.gyazo.com/8478e887ebb05e67ad3d92c4c3d4118a.jpg" alt="Image from Gyazo" width="394"/></a>
+
+El Jefe de Sala envía datos sobre una determinada mesa al sistema, pero este último falla a la hora de registrar los datos al producirse un error de envío de datos.
 
 ### Diagrama de comunicación de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/469df76fe7a285cf7525b88c85dc68d7"><img src="https://i.gyazo.com/469df76fe7a285cf7525b88c85dc68d7.jpg" alt="Image from Gyazo" width="1060"/></a>
 
+El Jefe de Sala pulsa el botón Aceptar en la interfaz IU_P_AsigMesas, a través de la cual se envían los datos introducidos y se procesan en ControlReservas, para ser asignados en la base de datos de mesas BBDD_Mesas, desde la cual se envía la confirmación de la mesa hasta llegar de vuelta al Jefe de Sala a través de la interfaz.
+
 ### Diagrama de comunicación alternativo de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/bcb16946084cf141996822f2c1aebfe6"><img src="https://i.gyazo.com/bcb16946084cf141996822f2c1aebfe6.jpg" alt="Image from Gyazo" width="1103"/></a>
+
+El Jefe de Sala pulsa el botón Aceptar en la interfaz IU_P_AsigMesas, a través de la cual se envían los datos introducidos y se procesan en ControlReservas, para ser asignados en la base de datos de mesas BBDD_Mesas, pero devuelve y muestra un error a través de la interfaz si no se pudo asignar la mesa.
 
 ## Diseño
 
@@ -36,23 +44,33 @@ A través de una interfaz IU_P_AsigMesas, diseñada para asignación de mesas po
 
 <a href="https://gyazo.com/3d2d2d509b9724e7d1388a28392d1c24"><img src="https://i.gyazo.com/3d2d2d509b9724e7d1388a28392d1c24.jpg" alt="Image from Gyazo" width="1965"/></a>
 
+En Presentación tendremos dos interfaces, IU_AsigMesa (destinada a las asignaciones de mesas) e IU_VerConfMesas (para visualizar la configuración de las mesas). Dichas interfaces se relacionarán con las clases Reserva y Mesa respectivamente, en el paquete de Dominio. Reserva se encarga de registrar los datos de las mesas reservadas por clientes, y Mesa de registrar los datos de cada una de las mesas independientemente de las reservas (aunque relacionadas, para compartir datos). La clase Mesa posee una clase de enumeración con los estados posibles de cada una de las mesas. Ambas clases se comunican a su vez con GestorMesa y GestorReserva del paquete de Persistencia, además del agente común para estas.
+
 ### Diagrama de secuencia de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/03fcd0c48f3e0ed036d96495ef165659"><img src="https://i.gyazo.com/03fcd0c48f3e0ed036d96495ef165659.jpg" alt="Image from Gyazo" width="1193"/></a>
+
+El Jefe de Sala pulsa aceptar en IU_AsigMesa, a partir de la cual se crea una nueva reserva con los datos proporcionados, tras lo cual crea un objeto Mesa que al momento de recibir un identificador comienza a comunicarse con el AgenteMesa y el Agente para gestionar los nuevos datos. Al validar los datos podremos, a través de la interfaz de IU_AsigMesa, cambiar el estado de la mesa asignada y automáticamente la fecha y hora de la última modificación de estado y se actualizan los datos de la mesa. Por último se registra la nueva reserva de la mesa asignada y se recibe una confirmación positiva de vuelta si todo ha funcionado correctamente.
 
 ### Tablas de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/7b0079c75341ddd7aecc95091a5f92db"><img src="https://i.gyazo.com/7b0079c75341ddd7aecc95091a5f92db.png" alt="Image from Gyazo" width="160"/></a>
 
+En la clase Reserva tendremos los atributos Turno (uno de los tres posibles), TurnoComCen (comida o cena), Comensales (numero de clientes que se sentarán a la mesa), NombreCliente (nombre del cliente al cual se reserva la mesa), y por último IdReserva, siendo esta última la clave primaria.
+
 ### Panel de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/f9da0b7c55378a9b2bc053c896a0f012"><img src="https://i.gyazo.com/f9da0b7c55378a9b2bc053c896a0f012.png" alt="Image from Gyazo" width="996"/></a>
+
+El boceto del panel presenta un TitleBorder con el texto "Asignar Mesa", conteniendo unas etiquetas definidoras (Nombre Cliente, Mesa, Comensales, ...), seguidas de entradas de texto para el nombre del cliente, dos ComboBox para Mesa y Turno, un Spinner para el numero de comensales, y la posibilidad de elegir el turno de comida o el de cena; además también incluye el botón "Asignar" al fondo para confirmar la asignación de reserva a una mesa.
 
 ## Implementación
 
 <a href="https://gyazo.com/52c4a2acb93169cedc0c93e745f11449"><img src="https://i.gyazo.com/52c4a2acb93169cedc0c93e745f11449.png" alt="Image from Gyazo" width="770"/></a>
 
-### Presentacion
+Al igual que en el boceto previo, la interfaz cuenta con un TitleBorder con el texto "Asignar Mesa", conteniendo unas etiquetas definidoras (Nombre Cliente, Mesa, Comensales, ...), seguidas de entradas de texto para el nombre del cliente, dos ComboBox para Mesa y Turno, un Spinner para el numero de comensales, y la posibilidad de elegir el turno de comida o el de cena; además también incluye el botón "Asignar" al fondo para confirmar la asignación de reserva a una mesa.
+
+### Presentación
 
 ### Dominio
 
