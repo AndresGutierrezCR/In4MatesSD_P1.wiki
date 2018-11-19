@@ -144,7 +144,7 @@ El cambio realizado es sobre esta estimación es el cambio de dos prioridades, a
 
 ## Estimacion de tiempo y prioridades V_2.0.0 (Final)
 
-<a href="https://gyazo.com/95f77bdff2a60a8d212542e08190657a"><img src="https://i.gyazo.com/95f77bdff2a60a8d212542e08190657a.png" alt="Image from Gyazo" width="841"/></a>
+<a href="https://gyazo.com/d3c206a41f05fe0324f226b62ee683e8"><img src="https://i.gyazo.com/d3c206a41f05fe0324f226b62ee683e8.png" alt="Image from Gyazo" width="842"/></a>
 
 Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hecho una estimación muy pesimista de los tiempos de trabajo de las disciplinas de la ingeniería del software de cada iteración. Por tanto hemos hecho una nueva estimación mas objetiva y optimista que la anterior, mas cercana a la realidad.
 
