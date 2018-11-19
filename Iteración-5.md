@@ -34,6 +34,10 @@ El sistema registrara en la base de datos de manera automática la hora en la qu
 
 <a href="https://gyazo.com/d61ce956e5c4151d29ec91f27275d17c"><img src="https://i.gyazo.com/d61ce956e5c4151d29ec91f27275d17c.jpg" alt="Image from Gyazo" width="1576"/></a>
 
+### Diagrama de secuencia de la iteracion 5 V1.0.0
+
+<a href="https://gyazo.com/c150691d618cd0fedadd83dfeeb775c6"><img src="https://i.gyazo.com/c150691d618cd0fedadd83dfeeb775c6.jpg" alt="Image from Gyazo" width="1013"/></a>
+
 ### Tablas de la iteracion 5 V1.0.0
 
 No se ha añadido ninguna nueva tabla a la BBDD.
