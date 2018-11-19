@@ -12,9 +12,13 @@ El jefe de sala tiene a su disposición una pantalla donde aparece una sección 
 
 <a href="https://gyazo.com/ead1975824435e1c640645cf07740e7b"><img src="https://i.gyazo.com/ead1975824435e1c640645cf07740e7b.jpg" alt="Image from Gyazo" width="657"/></a>
 
+A través de una interfaz IU_P_AsigMesas, diseñada para asignación de mesas por parte del jefe de sala, se accede a la funcionalidad controlReservas con la que se accede a la base de datos de mesas BBDD_Mesas.
+
 ### Diagrama de secuencia de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff"><img src="https://i.gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff.jpg" alt="Image from Gyazo" width="453"/></a>
+
+
 
 ### Diagrama de secuencia alternativo de la iteracion 2 V1.0.0
 
