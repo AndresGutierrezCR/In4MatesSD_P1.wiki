@@ -18,8 +18,6 @@ A través de una interfaz IU_P_AsigMesas, diseñada para asignación de mesas po
 
 <a href="https://gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff"><img src="https://i.gyazo.com/4300e8ceaa014ec52dbcd7fea24346ff.jpg" alt="Image from Gyazo" width="453"/></a>
 
-
-
 ### Diagrama de secuencia alternativo de la iteracion 2 V1.0.0
 
 <a href="https://gyazo.com/8478e887ebb05e67ad3d92c4c3d4118a"><img src="https://i.gyazo.com/8478e887ebb05e67ad3d92c4c3d4118a.jpg" alt="Image from Gyazo" width="394"/></a>
@@ -40,7 +38,7 @@ A través de una interfaz IU_P_AsigMesas, diseñada para asignación de mesas po
 
 ### Diagrama de secuencia de la iteracion 2 V1.0.0
 
-<a href="https://gyazo.com/7dbc9b69cf926158ba3abf4772794877"><img src="https://i.gyazo.com/7dbc9b69cf926158ba3abf4772794877.jpg" alt="Image from Gyazo" width="1193"/></a>
+<a href="https://gyazo.com/03fcd0c48f3e0ed036d96495ef165659"><img src="https://i.gyazo.com/03fcd0c48f3e0ed036d96495ef165659.jpg" alt="Image from Gyazo" width="1193"/></a>
 
 ### Tablas de la iteracion 2 V1.0.0
 
