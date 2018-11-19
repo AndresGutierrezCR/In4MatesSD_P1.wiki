@@ -52,6 +52,8 @@ Se dispone de una interfaz especializada en controles de mesas (IU_P_ConfMesas),
 
 ### Presentacion
 
+<a href="https://gyazo.com/0ccc514db5b29d4318a84705a569efa2"><img src="https://i.gyazo.com/0ccc514db5b29d4318a84705a569efa2.png" alt="Image from Gyazo" width="1618"/></a>
+
 ### Dominio
 
 #### Clase Mesa
