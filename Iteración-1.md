@@ -2,6 +2,10 @@
 
 En esta iteración se va a desarrollar el primer caso de uso: Ver configuracion de mesas
 
+### Documento Resumen de la Iteración 1
+
+[Documento Resumen Iteración 1](https://drive.google.com/file/d/1BeVvW_IV11VhMNzOxTw2U8maQkCBeIQ0/view?usp=sharing)
+
 ## Requisitos
 
 El jefe de sala tiene a su disposición una pantalla donde aparecen los tres turnos que hay por comida y por cena, con una configuración de mesas de 2, 4 y 6 comensales.
