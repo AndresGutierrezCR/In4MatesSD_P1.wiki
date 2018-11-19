@@ -5,6 +5,6 @@ Los empleados de **In4Mates Software Development** realizamos asambleas semanale
 * ![](https://lh5.googleusercontent.com/lMagpRFxiXQZBuDNO4eQly7LrHlIID-RGTwo6RB4No0a7kx2H2YIrBulAT7P1lyeyzzZuomscP7NMg=w1326-h637)[Acta 10 Octubre](https://drive.google.com/file/d/1KMOu5y0sr0BIomxy8IgxGTV3cqJKa8GG/view)
 * ![](https://lh5.googleusercontent.com/lMagpRFxiXQZBuDNO4eQly7LrHlIID-RGTwo6RB4No0a7kx2H2YIrBulAT7P1lyeyzzZuomscP7NMg=w1326-h637)[Acta 15 Octubre](https://drive.google.com/file/d/1z4zSvvAxl3Ya5jX-DV43i6HfqcVg9_ai/view)
 * ![](https://lh5.googleusercontent.com/lMagpRFxiXQZBuDNO4eQly7LrHlIID-RGTwo6RB4No0a7kx2H2YIrBulAT7P1lyeyzzZuomscP7NMg=w1326-h637)[Acta 05 Noviembre](https://drive.google.com/file/d/16YiUcmz2OxBuSzaJqqiWVRJ_nYgdj_qa/view?usp=sharing)
-
+* ![](https://lh5.googleusercontent.com/lMagpRFxiXQZBuDNO4eQly7LrHlIID-RGTwo6RB4No0a7kx2H2YIrBulAT7P1lyeyzzZuomscP7NMg=w1326-h637)[Acta 05 Noviembre](https://drive.google.com/file/d/1ps87MtoLvWFhJIXVmcYrNmBjZdP8Svm1/view?usp=sharing)
 
 
