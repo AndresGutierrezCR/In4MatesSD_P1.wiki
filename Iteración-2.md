@@ -48,6 +48,8 @@ El jefe de sala tiene a su disposición una pantalla donde aparece una sección 
 
 ## Implementación
 
+<a href="https://gyazo.com/52c4a2acb93169cedc0c93e745f11449"><img src="https://i.gyazo.com/52c4a2acb93169cedc0c93e745f11449.png" alt="Image from Gyazo" width="770"/></a>
+
 ### Presentacion
 
 ### Dominio
