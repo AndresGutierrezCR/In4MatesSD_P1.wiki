@@ -12,6 +12,8 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen los tres tur
 
 <a href="https://gyazo.com/b8fbcbb6861753b98b98272167603831"><img src="https://i.gyazo.com/b8fbcbb6861753b98b98272167603831.jpg" alt="Image from Gyazo" width="661"/></a>
 
+Se dispone de una interfaz especializada en controles de mesas (IU_P_ConfMesas), la cual accede a la funcionalidad de ControlMesas, y recoge datos de la base de datos de mesas (BBDD_Mesas).
+
 ### Diagrama de secuencia de la iteracion 1 V1.0.0
 
 <a href="https://gyazo.com/c38f7544cef71190a46347b0e63f095d"><img src="https://i.gyazo.com/c38f7544cef71190a46347b0e63f095d.jpg" alt="Image from Gyazo" width="443"/></a>
