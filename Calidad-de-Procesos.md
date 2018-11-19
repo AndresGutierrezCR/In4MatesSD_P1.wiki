@@ -3,7 +3,7 @@ Somos conscientes que todo proceso de evaluación y mejora requiere una evaluaci
 
 ## Cuestionario de Evaluación
 * Nivel de madurez 1.
- * Proceso de Implementación.
+  * Proceso de Implementación.
   * * * -Hemos definido una estrategia de implementación.
   * * * -Hemos identificado y obtenido los entornos software necesarios para llevar a cabo el proyecto. 
                        Posibles mejoras:  Diseñar una guía de buenas prácticas de programación.
