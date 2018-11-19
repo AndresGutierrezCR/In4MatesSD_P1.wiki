@@ -1,10 +1,10 @@
 # Iteración 3
 
-En esta iteración se va a desarrollar el tercer caso de uso: Asignar una mesa.
+En esta iteración se va a desarrollar el tercer caso de uso: Cancelar una reserva
 
 ## Requisitos
 
-El jefe de sala tiene a su disposición una pantalla donde aparecen las distintas reservas de misas que se han realizado para ese día. Desde esa pantalla se podrá seleccionar la reserva deseada y pulsando el botón de cancelar realizar la eliminación de la reserva.
+El jefe de sala tiene a su disposición una pantalla donde aparecen las distintas reservas de mesas que se han realizado para ese día. Desde esa pantalla se podrá seleccionar la reserva deseada y pulsando el botón de cancelar realizar la eliminación de la reserva.
 
 ## Análisis
 
