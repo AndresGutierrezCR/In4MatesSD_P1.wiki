@@ -44,6 +44,6 @@ Somos conscientes que todo proceso de evaluación y mejora requiere una evaluaci
              	
       * Posibles mejoras: Definir criterios para evaluar los elementos de información.
 
-    * Proceso de Aseguramiento de la Calidad.
-      * Hemos llevado a cabo las evaluaciones de los procesos del servicio
-      *En base al total de procesos utilizados, hemos determinado que nuestra organización se encuentra en el nivel de madurez 1.
+  * Proceso de Aseguramiento de la Calidad.
+    * Hemos llevado a cabo las evaluaciones de los procesos del servicio
+    *En base al total de procesos utilizados, hemos determinado que nuestra organización se encuentra en el nivel de madurez 1.
