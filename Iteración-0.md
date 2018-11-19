@@ -76,15 +76,15 @@ En esta tabla se incluyen la lista de requisitos final, con el número asignado 
 
 En el diagrama de casos de uso identificamos dos actores: el jefe de sala y el camarero
 
-* Jefe de sala: 
+* jefe de sala: 
  Los casos de usos para el jefe de sala son:
-  * Ver configuración mesas: este caso de uso permite mostrar las mesas disponibles en el local, ademas de el       numero de comensales de estas y el estado en el que están dichas mesas. 
-  * Asignar una mesa: El cliente llamara por teléfono al restaurante o acudirá para solicitar una reserva de una mesa, el jefe de sala tomará los datos a el cliente y realizara la reserva de la mesa.
+  * Ver configuración mesas: este caso de uso permite mostrar las mesas disponibles en el local, además del número de comensales de estas y el estado en el que están dichas mesas. 
+  * Asignar una mesa: El cliente llamara por teléfono al restaurante o acudirá para solicitar una reserva de una mesa, el jefe de sala tomará los datos al cliente y realizara la reserva de la mesa.
      * Si pasado un tiempo prudencial el cliente no acude a la reserva, ésta será cancelada.
  * Consultar estadísticas: El jefe de sala podrá consultar las estadísticas de los platos e ingredientes pedidos por los clientes de dicho restaurante.
 
 * Camarero: 
-  * Anotar la comanda: El camarero anotará la comanda de los cliente cuando este en su mesa.
+  * Anotar la comanda: El camarero anotará la comanda del cliente cuando esté en su mesa.
   * Pago y liberación de mesa: El camarero realizara el cobro a los clientes y preparar la mesa para los siguientes.
 
 *Ambos podrán:
@@ -96,11 +96,11 @@ En el diagrama de casos de uso identificamos dos actores: el jefe de sala y el c
 
 [Diagrama de caso de usos global v_1.1](https://i.gyazo.com/c7687fc55d1161f7f17d5f00b86d6b1f.jpg)
 
-* En la primera version del digrama de casos de uso nos hemos dado cuenta de que necesitamos mas casos de uso para satisfacer los requisitos funcionales del cliente. Se han añadido dos actores: cocina y almacén. 
+* En la primera versión del diagrama de casos de uso nos hemos dado cuenta de que necesitamos más casos de uso para satisfacer los requisitos funcionales del cliente. Se han añadido dos actores: cocina y almacén. 
 
- * El almacén podrá hacer uso del sistema para realizar una prevision de las comidas para tener el almacén siempre sumistrado.
+ * El almacén podrá hacer uso del sistema para realizar una previsión de las comidas para tener el almacén siempre sumistrado.
 
- * En cocina, se deberá poder notificar de que los platos pedidos por los clientes ya están preparados ademas de actualizar el almacén cada vez que se cocina un plato y lanzar una alarma si las provisiones bajan de cierto umbral. 
+ * En cocina, se deberá poder notificar de que los platos pedidos por los clientes ya están preparados además de actualizar el almacén cada vez que se cocina un plato y lanzar una alarma si las provisiones bajan de cierto umbral. 
  
 
 ### Diagrama de casos de uso global v_1.2
@@ -110,8 +110,8 @@ En el diagrama de casos de uso identificamos dos actores: el jefe de sala y el c
 
 [Diagrama de caso de usos global v_1.2](https://i.gyazo.com/4e673201ee825953e99034f91d29b58f.jpg)
 
-* En esta version hemos añadido un nuevo caso de uso que es necesario para poder diferenciar el tipo de usuario que se es dentro del sistema: autentificarse. A este caso de uso tendrán acceso todos los usuarios del sistema. 
-Ademas se ha cerrado el universo del programa a una aplicación monolítica de escritorio. 
+* En esta versión hemos añadido un nuevo caso de uso que es necesario para poder diferenciar el tipo de usuario que se es dentro del sistema: autentificarse. A este caso de uso tendrán acceso todos los usuarios del sistema. 
+Además se ha cerrado el universo del programa a una aplicación monolítica de escritorio. 
 
 ## Diagrama de casos de uso global v_1.4 Final
 
@@ -132,21 +132,21 @@ Ademas se ha cerrado el universo del programa a una aplicación monolítica de e
 
 <a href="https://gyazo.com/d904ed871f1df8e62735360124d9de33"><img src="https://i.gyazo.com/d904ed871f1df8e62735360124d9de33.png" alt="Image from Gyazo" width="1030"/></a>
 
-[Estimacion final](https://i.gyazo.com/d904ed871f1df8e62735360124d9de33.png)
+[Estimación final](https://i.gyazo.com/d904ed871f1df8e62735360124d9de33.png)
 
-Cada tarea será desempeñada por dos personas, las iteraciones principales (aquellas con prioridad 1 a 6) tienen una carga de trabajo de 73 horas con lo cual para finalizarlo en la fecha prevista (23 noviembre) se necesita una media de horas de trabajo semanales por cada grupo de empleados de 10 horas. Cada trabajador tendra un salario hora de 18 euros.
+Cada tarea será desempeñada por dos personas, las iteraciones principales (aquellas con prioridad 1 a 6) tienen una carga de trabajo de 73 horas con lo cual para finalizarlo en la fecha prevista (23 noviembre) se necesita una media de horas de trabajo semanales por cada grupo de empleados de 10 horas. Cada trabajador tendrá un salario hora de 18 euros.
 
-## Estimacion de tiempo y prioridades V_1.1.0
+## Estimación de tiempo y prioridades V_1.1.0
 
 <a href="https://gyazo.com/032535a4eeed973e8603edee39371378"><img src="https://i.gyazo.com/032535a4eeed973e8603edee39371378.png" alt="Image from Gyazo" width="827"/></a>
 
-El cambio realizado es sobre esta estimación es el cambio de dos prioridades, al considerar que el CDU010 tiene que tener una prioridad mas baja (más importante) que el CDU008. Por tanto hemos realizado un cambio en las prioridades y el CDU010 pasa a tener una prioridad 8 y el CDU008 pasa a tener una prioridad 9.
+El cambio realizado es sobre esta estimación es el cambio de dos prioridades, al considerar que el CDU010 tiene que tener una prioridad más baja (más importante) que el CDU008. Por tanto, hemos realizado un cambio en las prioridades y el CDU010 pasa a tener una prioridad 8 y el CDU008 pasa a tener una prioridad 9.
 
-## Estimacion de tiempo y prioridades V_2.0.0 (Final)
+## Estimación de tiempo y prioridades V_2.0.0 (Final)
 
 <a href="https://gyazo.com/d3c206a41f05fe0324f226b62ee683e8"><img src="https://i.gyazo.com/d3c206a41f05fe0324f226b62ee683e8.png" alt="Image from Gyazo" width="842"/></a>
 
-Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hecho una estimación muy pesimista de los tiempos de trabajo de las disciplinas de la ingeniería del software de cada iteración. Por tanto hemos hecho una nueva estimación mas objetiva y optimista que la anterior, mas cercana a la realidad.
+Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hecho una estimación muy pesimista de los tiempos de trabajo de las disciplinas de la ingeniería del software de cada iteración. Por tanto, hemos hecho una nueva estimación más objetiva y optimista que la anterior, más cercana a la realidad.
 
 ## Diagrama de Gantt V_1.0.0 (Final)
 
@@ -154,7 +154,7 @@ Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hech
 
 <a href="https://gyazo.com/70f3cf96ef22f152de04f4b4a3a64111"><img src="https://i.gyazo.com/70f3cf96ef22f152de04f4b4a3a64111.png" alt="Image from Gyazo" width="1004"/></a>
 
-## Estimacion de imputacion de horas linea base V_1.0.0 (Final)
+## Estimación de imputación de horas línea base V_1.0.0 (Final)
 
 <a href="https://gyazo.com/32654830a39db1965c74781b3229a7a9"><img src="https://i.gyazo.com/32654830a39db1965c74781b3229a7a9.png" alt="Image from Gyazo" width="767"/></a>
 
@@ -164,7 +164,7 @@ Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hech
 
 <a href="https://gyazo.com/38e505ba5e06dee4151518822c3f6211"><img src="https://i.gyazo.com/38e505ba5e06dee4151518822c3f6211.png" alt="Image from Gyazo" width="273"/></a>
 
-## Imputacion de horas linea base Real V_1.0.0 (Final)
+## Imputación de horas línea base Real V_1.0.0 (Final)
 
 <a href="https://gyazo.com/fb6597745f2e7e4a37bf25702f08ee21"><img src="https://i.gyazo.com/fb6597745f2e7e4a37bf25702f08ee21.png" alt="Image from Gyazo" width="768"/></a>
 
@@ -174,7 +174,7 @@ Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hech
 
 <a href="https://gyazo.com/008ad086a9d17cbfa3fc0b8009e1f4e9"><img src="https://i.gyazo.com/008ad086a9d17cbfa3fc0b8009e1f4e9.png" alt="Image from Gyazo" width="245"/></a>
 
-## Estimacion de imputacion de horas V_1.0.0 (Final)
+## Estimación de imputación de horas V_1.0.0 (Final)
 
 <a href="https://gyazo.com/3520aba639b6b430ee3987a9139d87de"><img src="https://i.gyazo.com/3520aba639b6b430ee3987a9139d87de.png" alt="Image from Gyazo" width="764"/></a>
 
@@ -186,20 +186,20 @@ Tras la realización de la iteración 1, nos hemos dado cuenta de que hemos hech
 
 <a href="https://gyazo.com/eeddcfc24d405ab36007e8c29daf872a"><img src="https://i.gyazo.com/eeddcfc24d405ab36007e8c29daf872a.png" alt="Image from Gyazo" width="274"/></a>
 
-# Estimacion de módulos V_1.0.0
+# Estimación de módulos V_1.0.0
 
 <a href="https://gyazo.com/a11e550b8330eeb3234f86315b343646"><img src="https://i.gyazo.com/a11e550b8330eeb3234f86315b343646.png" alt="Image from Gyazo" width="1958"/></a>
 
 Hemos decidido hacer ese reparto de los casos de uso en los módulos que implementaremos: 
 
-* El módulo 1 y el principal sera el modulo de reserva de mesas. Este modulo abarcará los primeros 5 casos de uso. La version final resultante de la implementación de los 5 casos de uso sera la 5.0.0 (consideramos que un modulo cambia de version 1.X.X a 2.X.X cuando ha realizado un cambio grande, en este caso la implementación completa de un caso de uso).
+* El módulo 1 y el principal será el módulo de reserva de mesas. Este módulo abarcará los primeros 5 casos de uso. La versión final resultante de la implementación de los 5 casos de uso será la 5.0.0 (consideramos que un módulo cambia de versión 1.X.X a 2.X.X cuando ha realizado un cambio grande, en este caso la implementación completa de un caso de uso).
 
-* El módulo 2 sera el módulo de control de acceso o módulo de autenticación.
+* El módulo 2 será el módulo de control de acceso o módulo de autenticación.
 
 **A partir de este punto nuestra aplicación cumplirá el producto mínimo viable (V_1.0.0)**
 
 * El módulo tres será el encargado de la gestión de los camareros: CDU007 y CDU010
 * El módulo cuatro es el encargado de la gestión de la cocina: CDU008
 * El módulo cinco el responsable de lanzar los avisos cuando el tiempo de los estados supra un umbral de tiempo: CDU006
-* El módulo seis, posibilitara la creación del estadísticas. CDU009
+* El módulo seis, posibilitara la creación de las estadísticas. CDU009
 * El modulo siete, el módulo de almacén que abarcará los casos de uso: CDU011, CDU012 y CDU013
