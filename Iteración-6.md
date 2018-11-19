@@ -12,14 +12,6 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 
 <a href="https://gyazo.com/4417571025e4ef7912bf4f1f972df9c7"><img src="https://i.gyazo.com/4417571025e4ef7912bf4f1f972df9c7.png" alt="Image from Gyazo" width="746"/></a>
 
-### Diagrama de comunicación de la iteracion 6 V1.0.0
-
-<a href="https://gyazo.com/ae4ea05b2d1c458b03a10a95885255ee"><img src="https://i.gyazo.com/ae4ea05b2d1c458b03a10a95885255ee.png" alt="Image from Gyazo" width="1076"/></a>
-
-### Diagrama de comunicación alternativo de la iteracion 6 V1.0.0
-
-<a href="https://gyazo.com/c2f6faa22f4bb30de50e856d17d13063"><img src="https://i.gyazo.com/c2f6faa22f4bb30de50e856d17d13063.png" alt="Image from Gyazo" width="1097"/></a>
-
 ### Diagrama de secuencia de la iteracion 6 V1.0.0
 
 <a href="https://gyazo.com/3433e1fc0453213cf9db35c306fbfb82"><img src="https://i.gyazo.com/3433e1fc0453213cf9db35c306fbfb82.png" alt="Image from Gyazo" width="379"/></a>
@@ -27,6 +19,14 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 ### Diagrama de secuencia alternativo de la iteracion 6 V1.0.0
 
 <a href="https://gyazo.com/34959b11e672a1b54026987b92edac5d"><img src="https://i.gyazo.com/34959b11e672a1b54026987b92edac5d.png" alt="Image from Gyazo" width="442"/></a>
+
+### Diagrama de comunicación de la iteracion 6 V1.0.0
+
+<a href="https://gyazo.com/ae4ea05b2d1c458b03a10a95885255ee"><img src="https://i.gyazo.com/ae4ea05b2d1c458b03a10a95885255ee.png" alt="Image from Gyazo" width="1076"/></a>
+
+### Diagrama de comunicación alternativo de la iteracion 6 V1.0.0
+
+<a href="https://gyazo.com/c2f6faa22f4bb30de50e856d17d13063"><img src="https://i.gyazo.com/c2f6faa22f4bb30de50e856d17d13063.png" alt="Image from Gyazo" width="1097"/></a>
 
 ## Diseño
 
@@ -52,3 +52,207 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 
 ## Implementación
 
+### Presentacion
+
+<a href="https://gyazo.com/6b9c0139135e8045f1b305801ae2fa62"><img src="https://i.gyazo.com/6b9c0139135e8045f1b305801ae2fa62.png" alt="Image from Gyazo" width="930"/></a>
+
+### Dominio
+
+#### Clase Usuario
+
+Clase usuario para la generacion de objetos de tipo usuario, para su creacion primero declaramos los distintos atributos y creamos un constructor vacio y otro con todos los atributos, a su vez creamos los distintos getters y setters.
+
+package org.Autenticacion.Dominio;
+
+import org.Autenticacion.Persistencia.GestorUsuario;
+
+public class Usuario {
+
+	private String nombre;
+	private String password;
+	private String tipo;
+	
+	private GestorUsuario gestorUsuario;
+	
+	public Usuario() {
+		this.gestorUsuario=new GestorUsuario();
+	}
+	
+	public Usuario(String nombre,String password,String tipo) {
+		this.gestorUsuario= new GestorUsuario();
+		this.nombre=nombre;
+		this.password=password;
+		this.tipo=tipo;
+	}
+
+	public String getNombre() {
+		return nombre;
+	}
+
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}
+
+	public String getPassword() {
+		return password;
+	}
+
+	public void setPassword(String password) {
+		this.password = password;
+	}
+
+	public String getTipo() {
+		return tipo;
+	}
+
+	public void setTipo(String tipo) {
+		this.tipo = tipo;
+	}
+
+	public GestorUsuario getGestorUsuario() {
+		return gestorUsuario;
+	}
+	
+	
+	public void eliminar () {
+		gestorUsuario.delete(this);
+	}
+	
+	public boolean leer() {
+		return gestorUsuario.read(this);
+	}
+	
+	public void leerTodo() {
+		gestorUsuario.readAll();
+	}
+	
+	public void modificar() {
+		gestorUsuario.update(this);
+	}
+	
+	public void insertar() {
+		gestorUsuario.insert(this);
+	}
+	
+	
+	
+}
+
+### Persistencia
+
+#### Clase Gestor Autenticacion
+
+El gestor de autenticacion nos servira de intermediario ente el agente de la base de datos y la capa de dominio, para ello crearemos una lista de usuarios donde se recogeran los distintos usuarios que esten registrados en la BBDD, este gestor nos permitira, añadir, leer, eliminar y modificar usuarios en nuestra BBDD.
+
+package org.Autenticacion.Persistencia;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import java.util.ArrayList;
+
+import org.Autenticacion.Dominio.Usuario;
+
+
+
+public class GestorUsuario {
+
+	
+	private ArrayList <Usuario> listaUsuarios;
+	
+	public GestorUsuario() {
+		this.listaUsuarios=new ArrayList<Usuario>();
+	}
+	
+	public ArrayList<Usuario> getListaUsuarios() {
+		return this.listaUsuarios;
+	}
+	
+	public void delete(Usuario usuario) {
+		try {
+			Agente.getAgente().modificar("DELETE FROM usuarios WHERE nombre = '"+usuario.getNombre()+"'");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+	
+	public void update(Usuario usuario) {
+		try {
+			Agente.getAgente().modificar("UPDATE usuarios SET nombre='"+usuario.getNombre()+"', "
+					+ "pass='"+usuario.getPassword()+"', tipo='"+usuario.getTipo()+"'"
+							+ " WHERE nombre = "+usuario.getNombre()+" AND pass='"+usuario.getPassword()+"' AND "
+									+ "tipo='"+usuario.getTipo()+"'");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+	
+	public void insert(Usuario usuario) {
+		try {
+			Agente.getAgente().modificar("INSERT INTO usuarios VALUES ('"+usuario.getNombre()+"',"
+					+ "'"+usuario.getPassword()+"','"+usuario.getTipo()+"')");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+	
+	public boolean read(Usuario usuario) {
+		ResultSet resultado;
+		boolean existe=false;
+		try {
+			resultado=Agente.getAgente().leer("SELECT * FROM usuarios WHERE nombre='"+usuario.getNombre()+"'"
+					+ " AND pass='"+usuario.getPassword()+"'");
+			
+			
+			
+			while(resultado.next()) {
+				existe=true;
+				usuario.setNombre(resultado.getString(1));
+				usuario.setPassword(resultado.getString(2));
+				usuario.setTipo(resultado.getString(3));
+				
+			}
+			
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+		return existe;
+	}
+	
+	public void readAll() {
+	ResultSet resultado;
+		
+		try {
+			resultado = Agente.getAgente().leer("SELECT * FROM usuarios");
+			Usuario usuario;
+			
+			while (resultado.next()){
+				
+				usuario=new Usuario(resultado.getString(1),resultado.getString(2),resultado.getString(3));
+				listaUsuarios.add(usuario);
+			}
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		} catch (Exception e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+	
+}
