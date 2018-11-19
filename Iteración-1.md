@@ -70,6 +70,8 @@ Cada una de las filas de la tabla corresponde a un objeto de tipo Mesa, con su c
 
 <a href="https://gyazo.com/0ccc514db5b29d4318a84705a569efa2"><img src="https://i.gyazo.com/0ccc514db5b29d4318a84705a569efa2.png" alt="Image from Gyazo" width="1618"/></a>
 
+Cada una de las filas de la tabla, ya implementada, corresponde a un objeto de tipo Mesa con su correspondiente identificador de mesas, el número de comensales, el estado en que se encuentra la mesa, y la fecha y hora del último cambio de estado realizado sobre cada mesa.
+
 ### Dominio
 
 #### Clase Mesa
