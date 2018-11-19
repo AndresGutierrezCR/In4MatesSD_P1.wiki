@@ -7,5 +7,6 @@
 ### Resumenes de las iteraciones
 
 [Documento Resumen Iteración 1](https://drive.google.com/file/d/1BeVvW_IV11VhMNzOxTw2U8maQkCBeIQ0/view?usp=sharing)
-[Documento Resumen Iteración 1](https://drive.google.com/file/d/1uF--P8y8catr2rw2mY_JalkydaMOckTV/view?usp=sharing)
+
+[Documento Resumen Iteración 2](https://drive.google.com/file/d/1uF--P8y8catr2rw2mY_JalkydaMOckTV/view?usp=sharing)
 
