@@ -34,6 +34,10 @@ El jefe de sala tiene a su disposición una pantalla donde aparecen las distinta
 
 <a href="https://gyazo.com/fc40d79e07cab4dd215b01e76bd4bc99"><img src="https://i.gyazo.com/fc40d79e07cab4dd215b01e76bd4bc99.jpg" alt="Image from Gyazo" width="1694"/></a>
 
+### Diagrama de secuencia de la iteracion 3 V1.0.0
+
+<a href="https://gyazo.com/359c4ca80c9e2ddf12d167dc5a2d1a56"><img src="https://i.gyazo.com/359c4ca80c9e2ddf12d167dc5a2d1a56.jpg" alt="Image from Gyazo" width="1295"/></a>
+
 ### Tablas de la iteracion 2 V1.0.0
 
 No se ha añadido ninguna nueva tabla a la BBDD.
