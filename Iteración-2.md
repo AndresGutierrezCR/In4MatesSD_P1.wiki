@@ -2,6 +2,10 @@
 
 En esta iteración se va a desarrollar el segundo caso de uso: Asignar una mesa.
 
+### Documento Resumen de la Iteración 2
+
+[Documento Resumen Iteración 2](https://drive.google.com/file/d/1uF--P8y8catr2rw2mY_JalkydaMOckTV/view?usp=sharing)
+
 ## Requisitos
 
 El jefe de sala tiene a su disposición una pantalla donde aparece una sección de registro de comensales, donde podrá añadir el nombre del cliente que desea hacer la reserva, el numero de comensales que le acompañan incluido el mismo, la asignación de la mesa, el camarero asignado a atenderles, el horario si es comida o cena y el turno, a su vez incluirá un botón de aceptar para registrar los datos.
