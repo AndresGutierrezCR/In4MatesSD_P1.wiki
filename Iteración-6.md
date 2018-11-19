@@ -34,6 +34,10 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 
 <a href="https://gyazo.com/06c1bd03cbfa0dbc3685bfcc709a5cb2"><img src="https://i.gyazo.com/06c1bd03cbfa0dbc3685bfcc709a5cb2.png" alt="Image from Gyazo" width="1180"/></a>
 
+### Diagrama de secuencia de la iteracion 6 V1.0.0
+
+<a href="https://gyazo.com/fe3dbfa02703b1f1b91296e641641830"><img src="https://i.gyazo.com/fe3dbfa02703b1f1b91296e641641830.jpg" alt="Image from Gyazo" width="1143"/></a>
+
 ### Diagrama de clases de la iteracion 6 V1.1.0 Final
 
 <a href="https://gyazo.com/0a88b6c68ced59ee100703eec848b48c"><img src="https://i.gyazo.com/0a88b6c68ced59ee100703eec848b48c.png" alt="Image from Gyazo" width="1180"/></a>
