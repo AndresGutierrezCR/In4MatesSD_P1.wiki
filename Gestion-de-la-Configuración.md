@@ -1,5 +1,7 @@
 ## Gestión de la configuración:
 
+[Documento](https://drive.google.com/file/d/19XTDCG6bXWUOim0pACJMsfnGGWHSzM0A/view?usp=sharing)
+
 * ### Introducción. 
 
 El propósito de este proceso es gestionar y controlar los elementos y configuraciones del sistema durante el ciclo de vida. Este proceso también gestiona la coherencia entre un producto y su definición de configuración asociada.
