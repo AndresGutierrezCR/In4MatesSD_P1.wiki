@@ -12,21 +12,31 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 
 <a href="https://gyazo.com/4417571025e4ef7912bf4f1f972df9c7"><img src="https://i.gyazo.com/4417571025e4ef7912bf4f1f972df9c7.png" alt="Image from Gyazo" width="746"/></a>
 
+La interfaz IU_Autenticación se comunica con la funcionalidad de Gestor_Login y a su vez accede a los datos de la base de datos de usuarios registrados (empleados).
+
 ### Diagrama de secuencia de la iteracion 6 V1.0.0
 
 <a href="https://gyazo.com/3433e1fc0453213cf9db35c306fbfb82"><img src="https://i.gyazo.com/3433e1fc0453213cf9db35c306fbfb82.png" alt="Image from Gyazo" width="379"/></a>
+
+El usuario envia datos de login y si son correctos se muestra una confirmación de validez y permite el acceso al programa.
 
 ### Diagrama de secuencia alternativo de la iteracion 6 V1.0.0
 
 <a href="https://gyazo.com/34959b11e672a1b54026987b92edac5d"><img src="https://i.gyazo.com/34959b11e672a1b54026987b92edac5d.png" alt="Image from Gyazo" width="442"/></a>
 
+El usuario envia datos de login pero si son incorrectos se muestra una ventana de "error al introducir datos, datos incorrectos" y de deniega el acceso al programa.
+
 ### Diagrama de comunicación de la iteracion 6 V1.0.0
 
 <a href="https://gyazo.com/ae4ea05b2d1c458b03a10a95885255ee"><img src="https://i.gyazo.com/ae4ea05b2d1c458b03a10a95885255ee.png" alt="Image from Gyazo" width="1076"/></a>
 
+El usuario introduce datos de login en la interfaz de LogIn, que los envía para ser contrastados con los existentes en la base de datos de usuarios, y si coinciden con un usuario registrado se le permite el acceso.
+
 ### Diagrama de comunicación alternativo de la iteracion 6 V1.0.0
 
 <a href="https://gyazo.com/c2f6faa22f4bb30de50e856d17d13063"><img src="https://i.gyazo.com/c2f6faa22f4bb30de50e856d17d13063.png" alt="Image from Gyazo" width="1097"/></a>
+
+El usuario introduce datos de login en la interfaz de LogIn, que los envía para ser contrastados con los existentes en la base de datos de usuarios, y si no coinciden con un usuario registrado se le deniega el acceso.
 
 ## Diseño
 
@@ -34,13 +44,24 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 
 <a href="https://gyazo.com/06c1bd03cbfa0dbc3685bfcc709a5cb2"><img src="https://i.gyazo.com/06c1bd03cbfa0dbc3685bfcc709a5cb2.png" alt="Image from Gyazo" width="1180"/></a>
 
+En el paquete de presentación tenemos la interfaz IU_Autenticacion.
+En el paquete de dominio tenemos la clase Usuario, con los datos más importantes del mismo (Nombre, Contraseña y Tipo).
+En el paquete de persistencia tenemos la clase GestorAutenticacion justo con su Agente. 
+
 ### Diagrama de secuencia de la iteracion 6 V1.0.0
 
 <a href="https://gyazo.com/fe3dbfa02703b1f1b91296e641641830"><img src="https://i.gyazo.com/fe3dbfa02703b1f1b91296e641641830.jpg" alt="Image from Gyazo" width="1143"/></a>
 
+El usuario escribe un nombre de usuario registrado y una contraseña, que se envían y contrastan con datos existentes para confirmar o denegar el acceso al programa para el usuario que introduce los datos de login.
+
 ### Diagrama de clases de la iteracion 6 V1.1.0 Final
 
 <a href="https://gyazo.com/0a88b6c68ced59ee100703eec848b48c"><img src="https://i.gyazo.com/0a88b6c68ced59ee100703eec848b48c.png" alt="Image from Gyazo" width="1180"/></a>
+
+En el paquete de presentación tenemos la interfaz IU_Autenticacion.
+En el paquete de dominio tenemos la clase Usuario, con los datos más importantes del mismo (Nombre, Contraseña y Tipo).
+En el paquete de persistencia tenemos la clase GestorAutenticacion justo con su Agente.
+Se añaden nuevas funcionalidades dentro de la clase Usuario para esta versión final del Diagrama de Clases de la iteración 6.
 
 ### Documento cambios realizados para el desarrollo Iteración 6
 
@@ -55,6 +76,8 @@ Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nom
 ### Presentacion
 
 <a href="https://gyazo.com/6b9c0139135e8045f1b305801ae2fa62"><img src="https://i.gyazo.com/6b9c0139135e8045f1b305801ae2fa62.png" alt="Image from Gyazo" width="930"/></a>
+
+Ventana correspondiente a la Autenticación del programa por parte de los usuarios. Presenta los campos para Nombre de Usuario, Contraseña, y un botón de acceso con el texto "Entrar".
 
 ### Dominio
 
