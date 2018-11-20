@@ -16,4 +16,6 @@
 
 [Documento Resumen Iteración 4](https://drive.google.com/file/d/1hvzEtZMXO0XEkP4A9ioMjUF3b9I7GaO1/view?usp=sharing)
 
+[Documento Resumen Iteración 5](https://drive.google.com/file/d/1CX11af_Aj02_nkXMvUwIS7ZtWoEAC3pR/view?usp=sharing)
+
 
