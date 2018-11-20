@@ -2,6 +2,10 @@
 
 En esta iteración se va a desarrollar el quinto caso de uso: Guardar la hora inicio nuevo estado.
 
+### Documento Resumen de la Iteración 5
+
+[Documento Resumen Iteración 5](https://drive.google.com/file/d/1CX11af_Aj02_nkXMvUwIS7ZtWoEAC3pR/view?usp=sharing)
+
 ## Requisitos
 
 El sistema registrara en la base de datos de manera automática la hora en la que se produce un cambio en el estado de una mesa.
