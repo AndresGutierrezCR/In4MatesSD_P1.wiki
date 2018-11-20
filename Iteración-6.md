@@ -71,6 +71,8 @@ Se añaden nuevas funcionalidades dentro de la clase Usuario para esta versión 
 
 <a href="https://gyazo.com/cfcca0ab8ae9455adaf2065b89d0a724"><img src="https://i.gyazo.com/cfcca0ab8ae9455adaf2065b89d0a724.jpg" alt="Image from Gyazo" width="904"/></a>
 
+Boceto de ventana correspondiente a la Autenticación del programa por parte de los usuarios. Presenta los campos para Usuario, Contraseña, y un botón con el texto "Entrar" para verificar los datos y acceder al programa.
+
 ## Implementación
 
 ### Presentacion
