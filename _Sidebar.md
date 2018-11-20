@@ -16,3 +16,5 @@
 + 3.7. [Iteración 6](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Iteraci%C3%B3n-6)
 4. [Calidad de procesos](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Calidad-de-Procesos)
 5. [Calidad de productos](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Calidad-de-Productos)
+6. [Gestión de Configuración](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Gestion-de-la-Configuración)
+
