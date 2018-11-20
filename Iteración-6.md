@@ -69,7 +69,7 @@ Se añaden nuevas funcionalidades dentro de la clase Usuario para esta versión 
 
 ### Panel de la iteracion 6 V1.0.0
 
-(insertar imagen de la interfaz)
+<a href="https://gyazo.com/cfcca0ab8ae9455adaf2065b89d0a724"><img src="https://i.gyazo.com/cfcca0ab8ae9455adaf2065b89d0a724.jpg" alt="Image from Gyazo" width="904"/></a>
 
 ## Implementación
 
