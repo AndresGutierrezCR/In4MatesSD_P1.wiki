@@ -20,4 +20,8 @@ Podeis seguir todo nuestro trabajo a traves de nuestra [Pagina web](https://site
 
 [Documento Resumen Iteración 5](https://drive.google.com/file/d/1CX11af_Aj02_nkXMvUwIS7ZtWoEAC3pR/view?usp=sharing)
 
+[Documento Resumen Iteración 6](https://drive.google.com/file/d/1GAmDUrsdg0Kq4FA2PRvmiBeluA7IYPl-/view?usp=sharing
+)
+
+
 
