@@ -2,6 +2,10 @@
 
 En esta iteración se va a desarrollar el cuarto caso de uso: Cambiar estado mesa.
 
+### Documento Resumen de la Iteración 4
+
+[Documento Resumen Iteración 4](https://drive.google.com/file/d/1hvzEtZMXO0XEkP4A9ioMjUF3b9I7GaO1/view?usp=sharing)
+
 ## Requisitos
 
 El camarero podrá acceder a una interfaz desde la cual podrá tener acceso a las distintas mesas con los distintos estados en las que estas se pueden encontrar, aparecerá a su vez por que estados ya ha pasado la mesa, en que estado se encuentra actualmente y se podrá cambiar a los siguientes estados si el camarero así lo cree oportuno.
