@@ -9,5 +9,5 @@ De las características de Calidad de Producto definidas en ISO/IEC 25010, consi
 
 * Fiabilidad. Teniendo en cuenta que la fiabilidad se define como la probabilidad de que el sistema funcione durante un determinado periodo de tiempo, podemos garantizar que las aplicaciones desarrolladas en nuestra organización satisfacen tal característica. Al tratarse de una aplicación monolítica, utilizamos pocos recursos hardware, y el único tipo de fallo que podemos tener está relacionado con fallos técnicos del software.
 
-*Compatibilidad. Nuestros productos no tienen ninguna restricción respecto al sistema operativo sobre el que ejecutarse, y por tanto pueden ser utilizado en cualquier dispositivo que tenga instalado el intérprete de Java
+* Compatibilidad. Nuestros productos no tienen ninguna restricción respecto al sistema operativo sobre el que ejecutarse, y por tanto pueden ser utilizado en cualquier dispositivo que tenga instalado el intérprete de Java
 
