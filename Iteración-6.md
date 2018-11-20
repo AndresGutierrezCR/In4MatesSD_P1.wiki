@@ -2,6 +2,10 @@
 
 En esta iteración se va a desarrollar el sexto caso de uso: Autenticarse.
 
+### Documento Resumen de la Iteración 6
+
+[Documento Resumen Iteración 6](https://drive.google.com/file/d/1GAmDUrsdg0Kq4FA2PRvmiBeluA7IYPl-/view?usp=sharing)
+
 ## Requisitos
 
 Los usuarios que accedan al sistema deben autenticarse mediante el uso de un nombre de usuario y una contraseña que se encontraran almacenados previamente en la base de datos.
