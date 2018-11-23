@@ -17,4 +17,4 @@
 4. [Calidad de procesos](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Calidad-de-Procesos)
 5. [Calidad de productos](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Calidad-de-Productos)
 6. [Gestión de Configuración](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Gestion-de-la-Configuración)
-
+7. [Ejercicios](https://github.com/AndresGutierrezCR/In4MatesSD_P1/wiki/Ejercicios)
