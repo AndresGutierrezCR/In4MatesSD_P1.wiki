@@ -44,11 +44,9 @@
 
 ## Autenticación
 
-<a href="https://gyazo.com/c39eb3ea3e56a973113dac66717f19e8"><img src="https://i.gyazo.com/c39eb3ea3e56a973113dac66717f19e8.png" alt="Image from Gyazo" width="1602"/></a>
+<a href="https://gyazo.com/73a5b5236bff2ff21ca7ebd67ae502b4"><img src="https://i.gyazo.com/73a5b5236bff2ff21ca7ebd67ae502b4.png" alt="Image from Gyazo" width="1602"/></a>
 
-<a href="https://gyazo.com/219289ce7e77c7a562b04d47195bac88"><img src="https://i.gyazo.com/219289ce7e77c7a562b04d47195bac88.png" alt="Image from Gyazo" width="1602"/></a>
-
-<a href="https://gyazo.com/d06e554cfd220a12a49b84994a9e7dc6"><img src="https://i.gyazo.com/d06e554cfd220a12a49b84994a9e7dc6.png" alt="Image from Gyazo" width="1602"/></a>
+<a href="https://gyazo.com/f9f41294f4eabf86dba4c4ecd021e08e"><img src="https://i.gyazo.com/f9f41294f4eabf86dba4c4ecd021e08e.png" alt="Image from Gyazo" width="1602"/></a>
 
 ## Reserva Mesas
 
@@ -56,10 +54,14 @@
 
 ## Autenticación
 
-<a href="https://gyazo.com/612e75241104e18b5bbaa454b7c56803"><img src="https://i.gyazo.com/612e75241104e18b5bbaa454b7c56803.png" alt="Image from Gyazo" width="1602"/></a>
+<a href="https://gyazo.com/b090a8ab5a0d7b35ae546f944e22776e"><img src="https://i.gyazo.com/b090a8ab5a0d7b35ae546f944e22776e.png" alt="Image from Gyazo" width="1602"/></a>
+
+## Reserva Mesas
 
 # FindBugs Después del Mantenimiento
 
 ## Autenticación
 
-<a href="https://gyazo.com/84a8f582feaead2d844d32a0d8321000"><img src="https://i.gyazo.com/84a8f582feaead2d844d32a0d8321000.png" alt="Image from Gyazo" width="1602"/></a>
+<a href="https://gyazo.com/5d613d429207c5dc0ca171babe6b7b6e"><img src="https://i.gyazo.com/5d613d429207c5dc0ca171babe6b7b6e.png" alt="Image from Gyazo" width="1602"/></a>
+
+## Reserva Mesas
