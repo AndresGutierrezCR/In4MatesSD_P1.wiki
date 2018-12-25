@@ -6,7 +6,5 @@
 
 <a href="https://gyazo.com/def2ddd03509ee1ca305133ee626131e"><img src="https://i.gyazo.com/def2ddd03509ee1ca305133ee626131e.png" alt="Image from Gyazo" width="1602"/></a>
 
-<a href="https://gyazo.com/6e93ee94666898a3257dcc47ddb0d465"><img src="https://i.gyazo.com/6e93ee94666898a3257dcc47ddb0d465.png" alt="Image from Gyazo" width="1602"/></a>
-
 ##Reserva Mesas
 
