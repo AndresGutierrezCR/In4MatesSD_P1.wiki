@@ -50,13 +50,19 @@
 
 ## Reserva Mesas
 
+<a href="https://gyazo.com/5ccdafa2509a85d79a2e378e0f9e7ef0"><img src="https://i.gyazo.com/5ccdafa2509a85d79a2e378e0f9e7ef0.png" alt="Image from Gyazo" width="1602"/></a>
+
 # PMD  Después del Mantenimiento
 
 ## Autenticación
 
 <a href="https://gyazo.com/b090a8ab5a0d7b35ae546f944e22776e"><img src="https://i.gyazo.com/b090a8ab5a0d7b35ae546f944e22776e.png" alt="Image from Gyazo" width="1602"/></a>
 
+<a href="https://gyazo.com/b7f7837aedf6a607eb07ce8bdb3d6c6a"><img src="https://i.gyazo.com/b7f7837aedf6a607eb07ce8bdb3d6c6a.png" alt="Image from Gyazo" width="1602"/></a>
+
 ## Reserva Mesas
+
+<a href="https://gyazo.com/8a48434dff588e423cc565aba851bd9b"><img src="https://i.gyazo.com/8a48434dff588e423cc565aba851bd9b.png" alt="Image from Gyazo" width="1602"/></a>
 
 # FindBugs Después del Mantenimiento
 
@@ -65,3 +71,5 @@
 <a href="https://gyazo.com/5d613d429207c5dc0ca171babe6b7b6e"><img src="https://i.gyazo.com/5d613d429207c5dc0ca171babe6b7b6e.png" alt="Image from Gyazo" width="1602"/></a>
 
 ## Reserva Mesas
+
+<a href="https://gyazo.com/f503d0f1886a0237220c1f7ac4b85612"><img src="https://i.gyazo.com/f503d0f1886a0237220c1f7ac4b85612.png" alt="Image from Gyazo" width="1602"/></a>
